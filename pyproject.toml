@@ -11,7 +11,8 @@ license = { text = "BSD" }
 authors = [
     { name = "J. Xavier Prochaska", email = "jxp@ucsc.edu" },
     { name = "P. Cornillon"},
-    { name = "J. Tallman", email = "jttallman@ucdavis.edu" }
+    { name = "J. Tallman", email = "jttallman@ucdavis.edu" },
+    { name = "L. Hoffman", email = "lhoffma2@ucsc.edu" }
 ]
 classifiers = [
     "Intended Audience :: Science/Research",
