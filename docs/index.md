@@ -48,10 +48,10 @@ pip install -e .
 
 ## Authors
 
-- J. Xavier Prochaska (jxp@ucsc.edu)
-- P. Cornillon
 - J. Tallman (jttallman@ucdavis.edu)
 - L. Hoffman (lhoffma2@ucsc.edu)
+- J. Xavier Prochaska (jxp@ucsc.edu)
+- P. Cornillon
 
 ## License
 

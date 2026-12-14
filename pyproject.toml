@@ -9,10 +9,10 @@ description = "Fronts in the Ocean"
 readme = "README.md"
 license = { text = "BSD" }
 authors = [
-    { name = "J. Xavier Prochaska", email = "jxp@ucsc.edu" },
-    { name = "P. Cornillon"},
     { name = "J. Tallman", email = "jttallman@ucdavis.edu" },
-    { name = "L. Hoffman", email = "lhoffma2@ucsc.edu" }
+    { name = "L. Hoffman", email = "lhoffma2@ucsc.edu" },
+    { name = "J. Xavier Prochaska", email = "jxp@ucsc.edu" },
+    { name = "P. Cornillon"}
 ]
 classifiers = [
     "Intended Audience :: Science/Research",
