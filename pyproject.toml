@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "dbof-in-native-grid"
 version = "0.0.dev0"
-description = "Fronts in the Ocean"
+description = "Native-grid preprocessing of LLC4320 model output into analysis-ready fields"
 readme = "README.md"
 license = "BSD-3-Clause"
 license-files = ["LICENSE"]
@@ -21,7 +21,10 @@ classifiers = [
     "Programming Language :: Python :: 3"
 ]
 
-urls = { "Homepage" = "https://github.com/AI-for-Ocean-Science/" }
+[project.urls]
+Homepage = "https://github.com/Sea-Meets-the-Stars/llc4320-native-grid-preprocessing"
+Repository = "https://github.com/Sea-Meets-the-Stars/llc4320-native-grid-preprocessing"
+Issues = "https://github.com/Sea-Meets-the-Stars/llc4320-native-grid-preprocessing/issues"
 requires-python = ">=3.12"
 
 dependencies = [
