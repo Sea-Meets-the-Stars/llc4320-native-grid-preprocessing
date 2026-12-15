@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "dbof-in-native-grid"
 version = "0.0.dev0"
 description = "Fronts in the Ocean"
 readme = "README.md"
-license = { text = "BSD" }
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
 authors = [
     { name = "J. Tallman", email = "jttallman@ucdavis.edu" },
     { name = "L. Hoffman", email = "lhoffma2@ucsc.edu" },
