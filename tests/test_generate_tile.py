@@ -523,6 +523,8 @@ def test_output_path_verbatim(tmp_path):
 # Real-grid integration: rect_ij_to_tile against the LLC4320 grid.zarr on S3
 # ---------------------------------------------------------------------------
 
+@pytest.mark.integration
+@pytest.mark.s3_dbof
 @pytest.mark.parametrize(
     "i_rect, j_rect",
     [
