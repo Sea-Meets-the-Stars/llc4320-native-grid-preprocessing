@@ -1,3 +1,15 @@
+# llc4320-native-grid-preprocessing
+
+Native-grid preprocessing of LLC4320 model output into analysis-ready fields.
+
+The package computes physical fields and writes them as one of two products:
+1. Global maps stitch all thirteen LLC faces into full (12960, 17280) 2D arrays,
+where depth-resolved quantities are reduced to a single layer by a chosen depth
+strategy such as the surface, a fixed level, or a mixed-layer mean. 
+2. Tiles pull one 720 by 720 native block spanning all 51 depth levels, so
+the full water column is retained. 
+
+
 # Quickstart User Guide 
 
 ## Dataset Generation
