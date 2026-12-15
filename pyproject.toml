@@ -84,6 +84,8 @@ markers = [
     "mit: requires the MIT orcd filesystem (/orcd/data/abodner/003/LLC4320)",
     "s3_dbof: requires network + NRP S3 credentials for the dbof bucket (s3-west.nrp-nautilus.io)",
     "osn: requires network access to the public OSN kerchunk store (anonymous)",
+    "network: needs outbound network access",
+    "slow: takes a long time to run",
 ]
 # Integration tests are skipped unless --run-integration is passed;
 # that gating lives in tests/conftest.py (pytest_collection_modifyitems).
