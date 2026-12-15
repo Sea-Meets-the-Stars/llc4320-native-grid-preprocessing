@@ -1,0 +1,32 @@
+name: draft-pdf
+
+on:
+  push:
+    paths:
+      - paper/paper.md
+      - paper/paper.bib
+      - .github/workflows/draft-pdf.yml
+  pull_request:
+    paths:
+      - paper/paper.md
+      - paper/paper.bib
+  workflow_dispatch:
+
+jobs:
+  paper:
+    name: Build the JOSS paper
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile paper.md with Open Journals' inara
+        uses: openjournals/openjournals-draft-action@master
+        with:
+          journal: joss
+          paper-path: paper/paper.md
+
+      - name: Attach the PDF to this run
+        uses: actions/upload-artifact@v4
+        with:
+          name: paper
+          path: paper/paper.pdf
