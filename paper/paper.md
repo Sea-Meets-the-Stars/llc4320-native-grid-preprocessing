@@ -13,15 +13,15 @@ authors:
     orcid: 0000-0002-9563-8925
     corresponding: true
     affiliation: 1
+  - name: Jake Tallman
+    orcid: 0000-0000-0000-0000
+    affiliation: 3
   - name: J. Xavier Prochaska
     orcid: 0000-0002-7738-6875
     affiliation: 1
   - name: Peter Cornillon
     orcid: 0000-0002-7296-3282
     affiliation: 2
-  - name: Jake Tallman
-    orcid: 0000-0000-0000-0000
-    affiliation: 3
 affiliations:
   - name: University of California, Santa Cruz, United States
     index: 1
