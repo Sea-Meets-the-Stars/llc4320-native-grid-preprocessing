@@ -15,24 +15,28 @@ authors:
     affiliation: 1
   - name: Jake Tallman
     orcid: 0000-0000-0000-0000
-    affiliation: 3
+    affiliation: 2
   - name: J. Xavier Prochaska
     orcid: 0000-0002-7738-6875
     affiliation: 1
+  - name: Maike Sonnewald
+    orcid: 0000-0002-5136-9604
+    affiliation: 2
   - name: Peter Cornillon
     orcid: 0000-0002-7296-3282
-    affiliation: 2
+    affiliation: 3
 affiliations:
   - name: University of California, Santa Cruz, United States
     index: 1
   - name: Graduate School of Oceanography, University of Rhode Island, United States
-    index: 2
-  - name: University of California, Davis, United States
     index: 3
+  - name: University of California, Davis, United States
+    index: 2
 date: 15 December 2026
 bibliography: paper.bib
 ---
 
+<!-- TODO: Jake ORCID ID. -->
 <!-- Total length must be 750 to 1750 words. -->
 
 # Summary
@@ -163,14 +167,14 @@ machine learning methods to group those fronts based on their physical character
 visualization tool renders the generated products for interactive inspection. The approach and 
 generated fields were presented at the AGU26 Annual Meeting [@Tallman2026AGU].
 
-#TODO: Jake, is the clustering repo public? 
+<!--  #TODO: Jake, is the clustering repo public? -->
 
 The package is not specific to the authors' research. Anyone wanting physically
 consistent fields from LLC4320 on its native grid can use it, whether for fine-scale 
 dynamics, comparison between model configurations, or as a source of machine learning training data, 
 and the `OSN` pipeline makes the global surface products reachable without credentials. 
 
-#TODO: should we claim this last bit or not.. don't want to overload users accessing Spencer's data without asking him
+<!--  #TODO: should we claim this last bit or not.. don't want to overload users accessing Spencer's data without asking him -->
 
 # AI usage disclosure
 
