@@ -28,10 +28,10 @@ authors:
 affiliations:
   - name: University of California, Santa Cruz, United States
     index: 1
-  - name: Graduate School of Oceanography, University of Rhode Island, United States
-    index: 3
   - name: University of California, Davis, United States
     index: 2
+  - name: Graduate School of Oceanography, University of Rhode Island, United States
+    index: 3
 date: 15 December 2026
 bibliography: paper.bib
 ---
