@@ -154,7 +154,9 @@ data source from three pipelines, a public store requiring no credentials
 from a mirrored copy (`SURF`), and a full-depth mirror (`DEPTH`). The same
 calculations run whichever source is chosen, and because the public store
 covers the surface variables, the global surface products can be reproduced by
-anyone.
+anyone. The grid handling assumes a lat-lon-cap configuration, with resolution set by
+constants currently fixed for LLC4320, while the field calculations assume only
+an Arakawa C-grid.
 
 # Research impact statement
 
